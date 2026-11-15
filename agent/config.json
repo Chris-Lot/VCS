@@ -1,0 +1,18 @@
+{
+  "konto_eur": 10000,
+  "risiko_pro_trade_pct": 1.0,
+  "max_position_pct": 20.0,
+  "min_crv": 2.0,
+  "max_haltedauer_handelstage": 40,
+  "einstieg_gueltig_handelstage": 5,
+  "finalisten": 16,
+  "max_vorschlaege": 5,
+  "min_lage_52w": 0.5,
+  "earnings_sperre_tage": 7,
+  "stop_atr_min": 1.5,
+  "stop_atr_max": 3.0,
+  "ziel_atr_ausbruch": 4.0,
+  "ziel_atr_deckel": 6.0,
+  "ueberdehnt_atr": 3.0,
+  "markt_proxy": "SPY"
+}

@@ -1,0 +1,33 @@
+symbol,name,region,sektor
+AAPL,Apple,USA,Technologie
+MSFT,Microsoft,USA,Technologie
+NVDA,Nvidia,USA,Halbleiter
+GOOGL,Alphabet,USA,Internet
+AMZN,Amazon,USA,Handel/Cloud
+META,Meta Platforms,USA,Internet
+JPM,JPMorgan Chase,USA,Banken
+V,Visa,USA,Zahlungsverkehr
+LLY,Eli Lilly,USA,Pharma
+UNH,UnitedHealth,USA,Gesundheit
+XOM,Exxon Mobil,USA,Energie
+COST,Costco,USA,Handel
+CAT,Caterpillar,USA,Industrie
+PG,Procter & Gamble,USA,Konsum
+SAP,SAP (ADR),Deutschland,Software
+ASML,ASML (ADR),Niederlande,Halbleiter
+NVO,Novo Nordisk (ADR),Daenemark,Pharma
+AZN,AstraZeneca (ADR),Grossbritannien,Pharma
+NVS,Novartis (ADR),Schweiz,Pharma
+SHEL,Shell (ADR),Grossbritannien,Energie
+TTE,TotalEnergies (ADR),Frankreich,Energie
+UL,Unilever (ADR),Grossbritannien,Konsum
+HSBC,HSBC (ADR),Grossbritannien,Banken
+TSM,TSMC (ADR),Taiwan,Halbleiter
+TM,Toyota (ADR),Japan,Auto
+SONY,Sony (ADR),Japan,Elektronik
+BABA,Alibaba (ADR),China,Internet
+INFY,Infosys (ADR),Indien,IT-Dienste
+BHP,BHP (ADR),Australien,Rohstoffe
+MELI,MercadoLibre,Lateinamerika,Internet
+SHOP,Shopify,Kanada,Software
+RY,Royal Bank of Canada,Kanada,Banken
